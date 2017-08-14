@@ -1,0 +1,34 @@
+![senac logo](https://user-images.githubusercontent.com/22719369/29275550-e614a5be-80e1-11e7-8696-9ab7259a2255.jpg)
+
+Projeto de Desenvolvimento Prof. Dr. Paulo Roberto Gomes Luzzardi – Miguel Novack - Roger Rezende– William Kolosque
+
+Orientador Informal -
+
+# WebSports - Sistema para gerenciamento de quadras de futebol
+
+
+![logo 3](https://user-images.githubusercontent.com/22719369/29275296-0d45bb60-80e1-11e7-95b3-b1bab1723503.jpg)
+
+
+## Motivação/Justificativa
+
+Visando a dificuldade de proprietários de quadras esportivas, com o grande número de clientes, ter um controle de aluguéis e movimentação de caixa, o WebSports é um software que tem como objetivo auxiliar no controle de Quadras Poliesportivas, assim facilitando tanto o proprietário da quadra quanto o usuário, oferecendo comodidade para fazer reservas à distância. O sistema permitirá gerenciar clientes, produtos, quadras e gastos. 
+
+
+## Objetivo Geral
+
+O trabalho tem por objetivo desenvolver um programa para gerenciar quadras de futebol. O sistema faz a reserva de quadras, o cadastro de funcionários, cadastro de quadras e clientes. O sistema contará com uma área administrativa e uma área para funcionários. 
+E com o desenvolvimento do programa também será aguçado nossas habilidades e também a aprendermos o uso de novas tecnologias.
+
+## Objetivos Específicos
+
+* Estudar a linguagem de programação PHP
+* Elaborar levantamento de requisitos
+* Elaborar diagrama de classes 
+* Elaborar diagrama ER
+* Elaborar diagrama de casos de uso
+* Estudar o Framework Laravel
+* Layout do sistema
+* Desenvolvimento do CRUD
+* Atualizar a Wiki
+* Desenvolver o sistema
