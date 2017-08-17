@@ -18,7 +18,7 @@
   
 ### Requisitos não Funcionais
 
-[RNF 01] Sistema Web
+[RNF 01] Sistema Web  
 [RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios   
 [RNF 03] Apenas o proprietário/Gerente pode realizar o fechamento do caixa   
 [RNF 04] Usuários cadastrados podem fazer a reserva de quadras   
