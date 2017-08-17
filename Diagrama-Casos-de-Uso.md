@@ -1,3 +1,5 @@
 ## Diagrama de Casos de Uso
 
-![diagrama](https://user-images.githubusercontent.com/22719369/29365458-787f972e-826d-11e7-8af3-44932b17ce65.jpg)
+![diagrama](https://mglnb.github.io/WebSports-2.0/novo%20diagrama%20de%20casos%20de%20uso.jpg)
+
+Link para ver maior: [https://mglnb.github.io/WebSports-2.0/novo%20diagrama%20de%20casos%20de%20uso.jpg](https://mglnb.github.io/WebSports-2.0/novo%20diagrama%20de%20casos%20de%20uso.jpg)
