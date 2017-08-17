@@ -4,7 +4,7 @@
 Prof. Dr. Paulo Roberto Gomes Luzzardi  
 
 Integrantes  
-Miguel Novack Boanova - Róger Javiel Rezende– William Maich Kolosque  
+Miguel Novack Boanova - Róger Javiel Rezende– William Maich Kolosque - *******Aluno do turno da manhã  
 
 Orientador Informal - *******************  
 
