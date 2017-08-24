@@ -14,7 +14,7 @@
 
  Disciplina: Projeto de Desenvolvimento.  
  Professor: Dr. Paulo Roberto Gomes Luzzardi.   
- Orientador Informal: *******************    
+ Orientador Informal: Dr. Paulo Roberto Gomes Luzzardi.    
 
 ***
 
