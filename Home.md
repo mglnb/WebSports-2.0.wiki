@@ -1,14 +1,24 @@
-![senac logo](https://user-images.githubusercontent.com/22719369/29275550-e614a5be-80e1-11e7-8696-9ab7259a2255.jpg)  
+![Senac logo](https://user-images.githubusercontent.com/22719369/29275550-e614a5be-80e1-11e7-8696-9ab7259a2255.jpg)  
 
------Cadeira de Projeto de Desenvolvimento-----  
-Prof. Dr. Paulo Roberto Gomes Luzzardi  
+ 
 
-Integrantes  
-Miguel Novack Boanova - Róger Javiel Rezende– William Maich Kolosque - *******Aluno do turno da manhã  
+## Integrantes  
+* Miguel Novack Boanova 
+* Róger Javiel Rezende 
+* William Maich Kolosque
+* Carlos Gustavo Etchepare
+* Carlos Magno Etchepare
 
-Orientador Informal - *******************  
 
-# WebSports - Sistema para gerenciamento de quadras de futebol  
+***
+
+ Disciplina: Projeto de Desenvolvimento.  
+ Professor: Dr. Paulo Roberto Gomes Luzzardi.   
+ Orientador Informal: *******************    
+
+***
+
+## WebSports - Sistema para gerenciamento de quadras de futebol  
 
 
 ![logo 3](https://user-images.githubusercontent.com/22719369/29275296-0d45bb60-80e1-11e7-95b3-b1bab1723503.jpg)  
@@ -16,7 +26,7 @@ Orientador Informal - *******************
 
 ## Motivação/Justificativa  
 
-Temos como motivação principal o aprendizado de novas tecnologias, adaptação ao novo e conclusão de um sistema totalmente necessário para o dia a dia de usuários e proprietários de quadras espotivas.  
+Temos como motivação principal o aprendizado de novas tecnologias, adaptação ao novo e conclusão de um sistema totalmente necessário para o dia a dia de usuários e proprietários de quadras esportivas.  
 Visando a dificuldade desses proprietários, com o grande número de clientes, ter um controle de aluguéis e movimentação de caixa, o WebSports é um software que tem como objetivo auxiliar no controle dessas quadras, assim facilitando tanto o proprietário quanto o usuário. O sistema permitirá gerenciar clientes, produtos, quadras e gastos. 
 
 
