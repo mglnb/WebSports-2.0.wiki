@@ -18,7 +18,7 @@
 
 ***
 
-## WebSports - Sistema para gerenciamento de quadras de futebol  
+## WebSports - Sistema para Gerenciamento de Quadras Poliesportivas 
 
 
 ![logo 3](https://user-images.githubusercontent.com/22719369/29275296-0d45bb60-80e1-11e7-95b3-b1bab1723503.jpg)  
