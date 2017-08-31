@@ -49,3 +49,7 @@ da aplicação:
 * Layout do sistema  
 * Desenvolvimento de CRUDs  
 * Desenvolver o sistema  
+
+## Cronograma
+![Cronograma](https://mglnb.github.io/WebSports-2.0/Cronograma_31-08.png)
+###### Link para melhor visualização: http://goo.gl/JXungs
