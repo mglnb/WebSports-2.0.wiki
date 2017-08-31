@@ -3,7 +3,7 @@
  
 
 ## Integrantes  
-* Miguel Novack Boanova (Líder)  
+* **Miguel Novack Boanova** 
 * Róger Javiel Rezende  
 * William Maich Kolosque  
 * Carlos Gustavo Etchepare  
