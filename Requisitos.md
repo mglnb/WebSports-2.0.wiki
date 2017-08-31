@@ -1,6 +1,7 @@
-## Requisitos Finais  
+## Requisitos  
+A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funcionais  
 
-### Requisitos Funcionais
+### Requisitos Funcionais  
 
 [RF 01] Gerenciar Cliente                                                                                  
 [RF 02] Gerenciar Funcionários  
@@ -16,7 +17,7 @@
 [RF 12] Gerar relatórios de clientes cadastrados  
 [RF 13] Gerar informações de locação  
   
-### Requisitos não Funcionais
+### Requisitos não Funcionais  
 
 [RNF 01] Sistema Web  
 [RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios   
