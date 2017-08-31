@@ -3,11 +3,11 @@
  
 
 ## Integrantes  
-* Miguel Novack Boanova (Líder)
-* Róger Javiel Rezende 
-* William Maich Kolosque
-* Carlos Gustavo Etchepare
-* Carlos Magno Etchepare
+* Miguel Novack Boanova (Líder)  
+* Róger Javiel Rezende  
+* William Maich Kolosque  
+* Carlos Gustavo Etchepare  
+* Carlos Magno Etchepare  
 
 
 ***
@@ -18,24 +18,27 @@
 
 ***
 
-## WebSports - Sistema para Gerenciamento de Quadras Poliesportivas 
+## WebSports - Sistema para Gerenciamento de Quadras Poliesportivas  
 
 
 ![logo 3](https://user-images.githubusercontent.com/22719369/29275296-0d45bb60-80e1-11e7-95b3-b1bab1723503.jpg)  
 
 
+
 ## Motivação/Justificativa  
 
-Temos como motivação principal o aprendizado de novas tecnologias, adaptação ao novo e conclusão de um sistema totalmente necessário para o dia a dia de usuários e proprietários de quadras esportivas.  
-Visando a dificuldade desses proprietários, com o grande número de clientes, ter um controle de aluguéis e movimentação de caixa, o WebSports é um software que tem como objetivo auxiliar no controle dessas quadras, assim facilitando tanto o proprietário quanto o usuário. O sistema permitirá gerenciar clientes, produtos, quadras e gastos. 
+Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de novas tecnologias, adaptação ao novo e o desenvolvimento de um sistema altamente necessário para o dia a dia de usuários e proprietários de quadras esportivas. Visando a dificuldade desses proprietários, com o grande número de clientes, ter um controle de aluguéis e movimentação de caixa, o WebSports é um software que tem como objetivo auxiliar no controle dessas quadras, assim facilitando tanto o proprietário quanto os usuários. O sistema permitirá gerenciar clientes, produtos, quadras e gastos.  
 
 
-## Objetivo Geral
+## Objetivo Geral  
 
-O trabalho tem por objetivo desenvolver um programa para gerenciar quadras de futebol. O sistema faz reservas de quadras,  cadastro de funcionários, cadastro de quadras e clientes. O sistema contará com uma área administrativa e uma área para funcionários. 
-Com a programação do sistema e com o decorrer do semestre, estaremos cada vez mais melhorando nossas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
+O trabalho tem por objetivo geral desenvolver um programa para gerenciar quadras de futebol. O sistema permite fazer reservas de quadras, cadastro de funcionários, cadastro de quadras e clientes. O sistema contará com uma área administrativa e uma área para funcionários. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando nossas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
+
 
 ## Objetivos Específicos  
+
+A seguir serão apresentados os objetivos específicos necessários ao desenvolvimento
+da aplicação:  
 
 * Estudar as linguagens de programação utilizadas no projeto  
 * Elaborar levantamento de requisitos  
