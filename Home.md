@@ -3,11 +3,11 @@
  
 
 ## Integrantes  
-* **Miguel Novack Boanova** 
-* Róger Javiel Rezende  
-* William Maich Kolosque  
-* Carlos Gustavo Etchepare  
-* Carlos Magno Etchepare  
+* **Miguel Novack Boanova** - Front-end
+* Róger Javiel Rezende - Back-end
+* William Maich Kolosque - DBA
+* Carlos Gustavo Etchepare - Tester
+* Carlos Magno Etchepare - Tester
 
 
 ***
@@ -53,11 +53,3 @@ da aplicação:
 ## Cronograma
 ![Cronograma](https://mglnb.github.io/WebSports-2.0/Cronograma_31-08.png)
 ###### Link para melhor visualização: http://goo.gl/JXungs
-
-## Distribuição de tarefas
-
-* Carlos Gustavo Etchepare - Desenvolvimento de testes
-* Carlos Magno Etchepare - Desenvolvimento de testes
-* Miguel Novack Boanova - Desenvolvimento do Frontend
-* Róger Javiel Rezende - Desenvolvimento do Backend
-* William Maich Kolosque - Desenvolvimento do Banco de dados e Deploy
