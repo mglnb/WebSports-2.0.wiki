@@ -3,11 +3,11 @@
  
 
 ## Integrantes  
-* **Miguel Novack Boanova** - Front-end
-* Róger Javiel Rezende - Back-end
-* William Maich Kolosque - Tester
-* Carlos Gustavo Etchepare - Back-end
-* Carlos Magno Etchepare - Back-end
+* **Miguel Novack Boanova** - _Front-end_
+* Róger Javiel Rezende - _Back-end_
+* William Maich Kolosque - _Tester_ (_Unit Test_, _Browser Automation_)
+* Carlos Gustavo Etchepare - _Back-end_
+* Carlos Magno Etchepare - _Back-end_
 
 
 ***
@@ -85,7 +85,8 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ## Diagrama ER
 
-![er](https://user-images.githubusercontent.com/22719369/29365612-01de5fb4-826e-11e7-960f-2af00b89e4e2.png)
+![er](https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png)
+>[https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png](https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png)
 
 
 
