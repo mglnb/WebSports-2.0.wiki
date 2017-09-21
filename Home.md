@@ -34,6 +34,15 @@ Como motivação principal deste trabalho, pretende-se melhorar o aprendizado de
 
 O trabalho tem por objetivo geral desenvolver um programa para gerenciar quadras de futebol. O sistema permite fazer reservas de quadras, cadastro de funcionários, cadastro de quadras e clientes. O sistema contará com uma área administrativa e uma área para funcionários. Com a programação do sistema e com o decorrer do semestre, desta forma, melhorando nossas habilidades de desenvolvimento e aprendendo a utilizar novas tecnologias.  
 
+### Tecnologias  
+1. Para auxílio e diminuição do código, utilizamos o [Laravel 5.5](https://laravel.com/).  
+1. Para gerenciamento de dependências utilizamos o [Composer](https://getcomposer.org/)  
+1. Ferramenta de Mapeamento Objeto-Relacional  [Eloquent ORM](https://laravel.com/docs/5.5/eloquent)  
+1. Para Front-end [VueJS](https://vuejs.org/)
+1. Plugins principal [FullCalendar.js](https://fullcalendar.io/)
+1. Para versionamento [GitHub](https://github.com/) e [Git](https://git-scm.com/).
+1. Para Testes de Back-end utilizamos o [PHPUnit com Laravel](https://laravel.com/docs/5.5/testing)
+1. Para Testes de Front-end utilizamos o [Laravel Dusk](https://laravel.com/docs/5.5/dusk)  
 
 ## Objetivos Específicos  
 
