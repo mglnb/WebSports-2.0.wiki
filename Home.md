@@ -6,8 +6,6 @@
 * **Miguel Novack Boanova** - _Front-end_
 * Róger Javiel Rezende - _Back-end_
 * William Maich Kolosque - _Tester_ (_Unit Test_, _Browser Automation_)
-* Carlos Gustavo Etchepare - _Back-end_
-* Carlos Magno Etchepare - _Back-end_
 
 
 ***
