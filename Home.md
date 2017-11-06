@@ -92,8 +92,8 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ## Diagrama ER
 
-![er](https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png)
->[https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png](https://mglnb.github.io/WebSports-2.0/Atualizado_13_09_17.png)
+![er](https://github.com/mglnb/WebSports-2.0/blob/develop/docs/ER_Atualizado_12_10_2017.png?raw=true)
+>[https://github.com/mglnb/WebSports-2.0/blob/develop/docs/ER_Atualizado_12_10_2017.png?raw=true](https://github.com/mglnb/WebSports-2.0/blob/develop/docs/ER_Atualizado_12_10_2017.png?raw=true)
 
 
 
