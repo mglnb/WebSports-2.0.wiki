@@ -3,9 +3,9 @@
  
 
 ## Integrantes  
-* **Miguel Novack Boanova** - _Front-end_
-* Róger Javiel Rezende - _Back-end_
-* William Maich Kolosque - _Tester_ (_Unit Test_, _Browser Automation_)
+* **Miguel Novack Boanova(Lider)** - _Front-end_ 
+* Róger Javiel Rezende - _Back-end_ e _Banco de Dados_
+* William Maich Kolosque - _Tester_ (_Unit Test_, _Browser Automation_), _Caderno de Campo_ e _Documentação_
 
 
 ***
