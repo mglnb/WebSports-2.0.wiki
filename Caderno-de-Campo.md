@@ -1,0 +1,216 @@
+Dia 16 de agosto 
+
+Foi criado o repositório do projeto Web sports-2.0, e foi feito a wiki, readme, e colocação dos diagramas.
+
+Dia 17 de agosto 
+
+Criado as primeiras Issue de test.
+
+Dia 24 de agosto
+
+Foi feito updates no Readme.
+Foi Transposto o sistema do Java Web para o PHP.
+Iniciar o Projeto Laravel e migrar o que já foi feito em Java do projeto antigo para o PHP.
+
+Dia 31 de Agosto
+
+Feito alterações na wiki, colocado o nome do lider em negrito. Foi colocado o cronograma do projeto.
+
+Dia 11 de Setembro 
+
+Foi removido o diagrama de classe da wiki, e foi melhorada a forma de pagamento.
+Foi fechada a issue da remoção do diagrama de classe e foi fechada a insue da transposição do projeto de java para php.
+
+Dia 13 de Setembro
+
+Foi feito e finalizado as alterações do ER do banco de dados.
+Foi fechada a insue das melhorias da forma de pagamento.
+
+Dia 14 de Setembro
+
+Melhorias nas imagens da Wiki.
+E updates no Readme.
+Atualizado as tecnologias utilizadas.
+Primeiro seminário.
+Feito a integração da VUE com o projeto.
+
+Dia 15 de Setembro
+
+Criada uma nova branch no git “feature/Views”.
+Adicionado a tela de login.
+
+Dia 16 de Setembro
+
+Adicionado um campo “Esqueceu sua senha”. 
+Retirado uma rota para teste.
+
+Dia 17 de Setembro
+
+Adicionado Helper para o IDE.
+
+Dia 18 de Setembro 
+
+Adicionado Procfile e fix um bug.
+Fix Procfile.
+FIx env.
+Feito Deploy para o servidor do Heroku.
+
+Dia 19 de Setembro
+
+Foi criado a autentificação utilizando API com o Laravel Passport.
+Criado o front para requisitar API de autentificação.
+Criado layout que irá listar todas reservas.
+Criação do layout para o CRUD de Quadras.
+Criação de um CRUD de reservas através do plugin “FullCalendar.js”.
+Criação do CRUD de funcionários.
+Criação de Relatórios utilizando plugins de Charts e PDF para VueJS.
+Refatorar banco de dados.
+Fechada a issue de teste.
+
+Dia 28 de Setembro
+
+Criado novo layout.
+Criada nova branch “feature/backEnd”
+Feito a programação do sistema de autentificação com Passport.
+
+Dia 30 de Setembro
+
+Modificado layout e fixes e adicionado o Cors.
+Autentificação concluida.
+
+Dia 2 de Outubro
+
+Alterado o layout criado um novo layout.
+Feito um merge da feature/ViewsVue para develop.
+Criado as segundas Views.
+Corrigido o bug no CORS.
+Programação do sistema de autentificação com o passport.
+Modificado layouts e fixes.
+Adicionado Cors.
+Modificado Procfile.
+Arrumado o bug do CORS e modificado PROCFILE para as novas views.
+
+Dia 5 de Outubro
+
+Atualização do ER.
+Criado issue de seminario de andamento.
+Alteração do campo da tabela Usuário para ”tipo”.
+Atualizado v1 e Novo layout.
+Criado uma nova branch para testes “feature/Testes”
+
+Dia 9 de Outubro
+
+Criado controller para reservas.
+Nova atualização de ER, Criação da model e migration de reserva.
+Adição de model e migration dos usuários.
+Nova atualização de ER, Criação da model e migration de quadras.
+
+Dia 10 de Outubro
+
+Adicionando relacionamento entre usuários e endereços.
+Adicionando relacionamento entre quadra e tipo de quadra.
+Adicionando relacionamento entre reserva e quadra.
+Adicionando relacionamento entre reserva e pagamento.  
+Adicionando relacionamento entre reserva e usuário.
+Alterando duas migrations.
+Correção do Bug no banco de dados.
+
+Dia 11 de Outubro
+
+ Liberação de campos para alteração nas tabelas, implementação de um seeder para teste e configuração de timezone brasileira.
+Seeder de teste para tipo de quadras.
+Seeder de teste para quadras.
+Seeder de teste para pagamentos.
+Seeder de teste para usuários.
+Seeder de teste para reservas.
+Atualização do Banco de dados conforme nova metodologia, tests em seeders e novos relacionamentos.
+
+Dia 13 de Outubro
+
+Atualização do Banco de dados.
+Issue de atualização do banco de dados fechada.
+Atualização do banco de dados conforme nova metodologia, testes em seeders e novos relacionamentos.
+Issue fechada do Diagrama ER.
+Issue fechada do Layout Autentificação.
+
+Dia 16 de Outubro
+
+Atualização do ER.
+Criado Controller para Reservas.
+Nova atualização de ER, Criação da model e migration de reserva.
+Adição de model e migration dos usuários.
+Nova Atualização de ER, Criação da model e migration de pagamentos.
+Nova Atualização de ER Criação da model e migration de quadras.
+Nova Atualização de ER Criação da model e migration de tipo de quadras.
+Adicionado relacionamento entre usuário e endereços.
+Adicionado relacionamento entre quadra e tipo de quadra.
+Adicionado relacionamento entre reserva e quadra.
+Adicionado relacionamento entre reserva e usuário.
+Alterado duas migrations.
+Correção de bug no banco de dados.
+Liberação de campos para alteração nas tabelas, implementação de um seeder para teste e configuração de timezone brasileira.
+ Seeder de teste para tipo de quadras.
+ Seeder de teste para quadras.
+ Seeder de teste para pagamentos.
+ Seeder de teste para usuários.
+ Seeder de teste para reservas.
+ Atualização do Banco de Dados conforme nova metodologia, testes em seeders e novos relacionamentos.
+ Adicicionado VueX.
+
+Dia 19 de Outubro
+
+Criado uma branch para atualização e correção da documentação.
+
+Dia 21 de Outubro
+
+Adicionado rotas protegidas.
+Feito o deploy.
+
+Dia 22 de Outubro
+
+Verificação se usuário está logado.
+
+Dia 26 de Outubro
+
+Feito alterações no readme.
+Feito pull request de feature/backEnd para develop.
+Feito alterações na ordem de chamada para não gerar problemas nos seeds.
+Adição de controller de user.
+Csrf comentado.
+
+ Dia 28 de Outubro
+
+Feito alterações na ordem de chamada para não gerar problemas nos seeds.
+Adição de controller de user.
+Csrf comentado.
+Feito merge de feature/backEnd para feature/ViewsVue.
+Verificando se está autentificando pra visitor pagina de login.
+
+Dia 1 de Novembro
+
+Wiki em single page.
+Atualizado o readme e colocado template.
+Colocado instalação do projeto no readme.
+Atualizado o readme.
+Feito pull request da feature/wiki para develop.
+
+Dia 4 de Novembro
+
+Criado a branch de testes.
+Feito alguns testes automatizados.
+
+Dia 6 de Novembro
+
+Feito merge da branch wiki para develop.
+Adicionado caderno de campo.
+Adicionado tecnologias no readme.
+Adicionado testes.
+Feito testes do banco de dados.
+
+Dia 8 de Novembro
+
+Adicionado VueX na develop.
+Adicionado rotas protegidas.
+Verificação se o usuário está logado.
+Conclusão do crud de usuário.
+Atualização do caderno de campo.
