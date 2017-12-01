@@ -14,23 +14,23 @@ Iniciar o Projeto Laravel e migrar o que já foi feito em Java do projeto antigo
 
 **Dia 31 de Agosto**
 
-Feito alterações na wiki, colocado o nome do lider em negrito. Foi colocado o cronograma do projeto.
+Feito alterações na wiki, colocado o nome do líder em negrito. Foi colocado o cronograma do projeto.
 
 **Dia 11 de Setembro** 
 
 Foi removido o diagrama de classe da wiki, e foi melhorada a forma de pagamento.
-Foi fechada a issue da remoção do diagrama de classe e foi fechada a insue da transposição do projeto de java para php.
+Foi fechada a issue da remoção do diagrama de classe e foi fechada a issue da transposição do projeto de java para php.
 
 **Dia 13 de Setembro**
 
 Foi feito e finalizado as alterações do ER do banco de dados.
-Foi fechada a insue das melhorias da forma de pagamento.
+Foi fechada a issue das melhorias da forma de pagamento.
 
 **Dia 14 de Setembro(Apresentação)**
 
 Melhorias nas imagens da Wiki.
 E updates no Readme.
-Atualizado as tecnologias utilizadas.
+Atualizado às tecnologias utilizadas.
 Primeiro seminário.
 Feito a integração da VUE com o projeto.
 
@@ -58,7 +58,7 @@ Feito Deploy para o servidor do Heroku.
 **Dia 19 de Setembro**
 
 Foi criado a autentificação utilizando API com o Laravel Passport.
-Criado o front para requisitar API de autentificação.
+Criado o front para requisitar API de autenticação.
 Criado layout que irá listar todas reservas.
 Criação do layout para o CRUD de Quadras.
 Criação de um CRUD de reservas através do plugin “FullCalendar.js”.
@@ -71,20 +71,20 @@ Fechada a issue de teste.
 
 Criado novo layout.
 Criada nova branch “feature/backEnd”
-Feito a programação do sistema de autentificação com Passport.
+Feito a programação do sistema de autenticação com Passport.
 
 **Dia 30 de Setembro**
 
 Modificado layout e fixes e adicionado o Cors.
-Autentificação concluida.
+Autenticação concluída.
 
 **Dia 2 de Outubro**
 
 Alterado o layout criado um novo layout.
 Feito um merge da feature/ViewsVue para develop.
-Criado as segundas Views.
+Criado às segundas Views.
 Corrigido o bug no CORS.
-Programação do sistema de autentificação com o passport.
+Programação do sistema de autenticação com o passport.
 Modificado layouts e fixes.
 Adicionado Cors.
 Modificado Procfile.
@@ -93,7 +93,7 @@ Arrumado o bug do CORS e modificado PROCFILE para as novas views.
 **Dia 5 de Outubro**
 
 Atualização do ER.
-Criado issue de seminario de andamento.
+Criado issue de seminário de andamento.
 Alteração do campo da tabela Usuário para ”tipo”.
 Atualizado v1 e Novo layout.
 Criado uma nova branch para testes “feature/Testes”
@@ -102,7 +102,7 @@ Criado uma nova branch para testes “feature/Testes”
 
 Criado controller para reservas.
 Nova atualização de ER, Criação da model e migration de reserva.
-Adição de model e migration dos usuários.
+Adição de modelo e migration dos usuários.
 Nova atualização de ER, Criação da model e migration de quadras.
 
 **Dia 10 de Outubro**
@@ -131,7 +131,7 @@ Atualização do Banco de dados.
 Issue de atualização do banco de dados fechada.
 Atualização do banco de dados conforme nova metodologia, testes em seeders e novos relacionamentos.
 Issue fechada do Diagrama ER.
-Issue fechada do Layout Autentificação.
+Issue fechada do Layout Autenticação.
 
 **Dia 16 de Outubro**
 
@@ -155,7 +155,7 @@ Liberação de campos para alteração nas tabelas, implementação de um seeder
  Seeder de teste para usuários.
  Seeder de teste para reservas.
  Atualização do Banco de Dados conforme nova metodologia, testes em seeders e novos relacionamentos.
- Adicicionado VueX.
+ Adicionado VueX.
 
 **Dia 19 de Outubro**
 
@@ -184,7 +184,7 @@ Feito alterações na ordem de chamada para não gerar problemas nos seeds.
 Adição de controller de user.
 Csrf comentado.
 Feito merge de feature/backEnd para feature/ViewsVue.
-Verificando se está autentificando pra visitor pagina de login.
+Verificando se está autenticando pra visitor página de login.
 
 **Dia 1 de Novembro**
 
@@ -217,7 +217,7 @@ Atualização do caderno de campo.
 
 **Dia 9 de Novembro(Apresentação)**
 
-Foram adicionado arquivos.
+Foram adicionados arquivos.
 Fechado o Pull request da Feature/back end
 Alteração da ordem de chamada para não gerar problemas nos seeds.
 Adição de controller de users, incompleto.
@@ -225,7 +225,7 @@ csrf comantado.
 Merge para branch develop.
 Finalização do crud de users.
 Merge do pull request da feature/backEnd.
-Finalizado a issue Lauout Reservas.
+Finalizado a issue Layout Reservas.
 Update do gitignore.
 Update do .env.
 Criado o .travis.yml
@@ -233,7 +233,7 @@ Pequenas alterações nos testes.
 Alterações no caderno de campo.
 Criado crud de reservas.
 Delete.env
-Criação de reservas concluido e modificação da model para crud funcionar com os relacionamentos.
+Criação de reservas concluído e modificação da model para crud funcionar com os relacionamentos.
 Adicionado tecnologias no readme.
 Adicionado axios e fixes.
 2º apresentação para banca.
@@ -251,8 +251,8 @@ Merge para develop.
 Feito o crud de quadras.
 Feito o crud de pagamentos.
 Feito correções no crud de pagamento.
-Feito o crud de endereco.
-Feito crud de clientes e correção do centroller das reservas.
+Feito o crud de endereço.
+Feito crud de clientes e correção do controller das reservas.
 Correção do controller das quadras.
 
 **Dia 20 de Novembro**
@@ -272,11 +272,11 @@ Issue criada adicionar relacionamentos no update.
 **Dia 23 de Novembro**
 
 Nova branch criada feature/viewsVue.
-Adicionado layout do calendario.
+Adicionado layout do calendário.
 
 **Dia 25 de Novembro**
 
-Atualizado o calendario.
+Atualizado o calendário.
 
 **Dia 27 de Novembro**
 
@@ -293,31 +293,33 @@ Adicionado update nas views e alteração no back.
 Adicionado relacionamento nas edições e correção de bug também nas edições.
 Método na controller para criptografar a senha de usuário.
 Merge na branch feature/backEnd para feature/viewsVue.
-Atualizado o calendario.
+Atualizado o calendário.
 Fix no front-end.
 Adicionado relacionamento nas edições e correção de bug também das edições.
 
 **Dia 29 de Novembro**
 
-Fachado a issue Campo password no back-end não está encriptando as senhas.
+Fechado a issue Campo password no back-end não está encriptando as senhas.
  
 **Dia 30 de Novembro**
 
 Update .travis.yml
-Atualização do calendario.
+Atualização do calendário.
 Fiz front-end
 Merge da branch feature/backEnd para feature/viewVue.
-Adicionado testes de autentificação.
+Adicionado testes de autenticação.
 Adicionado factores.
 Fechado a issue adicionar numero de reservas nas migrations.
 Fechamento de uma chave na model reserva.
-Alterado calendario e criado factory para reservas.
-Removido foreinkeys quando for dropar o banco, facilita migrate:refresh.
+Alterado calendário e criado factory para reservas.
+Removido foreignkeys quando for dropar o banco, facilita migrate:refresh.
 Update .travis.yml
-Alterado calendario e criado factory para reservas.
+Alterado calendário e criado factory para reservas.
 Atualizado o caderno de campo.
 
 
 
  
  
+
+
