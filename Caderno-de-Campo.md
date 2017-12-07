@@ -305,7 +305,7 @@ Fechado a issue Campo password no back-end não está encriptando as senhas.
 
 Update .travis.yml
 Atualização do calendário.
-Fiz front-end
+Fix front-end
 Merge da branch feature/backEnd para feature/viewVue.
 Adicionado testes de autenticação.
 Adicionado factores.
@@ -316,6 +316,55 @@ Removido foreignkeys quando for dropar o banco, facilita migrate:refresh.
 Update .travis.yml
 Alterado calendário e criado factory para reservas.
 Atualizado o caderno de campo.
+Mudado estilos e alterado rota e show do controller.
+Atualizado users seed para o auth_token também.
+
+**Dia 1 de Dezembro**
+
+Calendario update de campos.
+Fix short.
+Fechado a issue 19 calendario funcional.
+Listagem de reservas e alteração já disponivel no calendario.
+
+**Dia 2 de Dezembro**
+
+Deletado a branch feature/testes
+
+**Dia 3 de Dezembro**
+
+Mudado estilos e alterado rota e show do controller.
+Atualizado users seed para o auth_token também.
+Calendario com update de campos.
+Fix sort.
+Calendario funcional.
+
+**Dia 4 de Dezembro**
+
+Barra de edição.
+Alteração de ER. Adição de número de reservas.
+Merge da branch develop para feature/backEnd.
+Fechamento de uma chave na model reserva.
+
+**Dia 5 de Dezembro**
+
+Update ReservasTableSeeder.
+
+**Dia 6 de Dezembro**
+
+Alteração de ER. Adição de número de reservas.
+Merge da branch develop para feature/backEnd.
+Alteração da moodel e migration adicionando um campo de quant de locações.
+Update do readme.
+update .travis.yml
+update database.php
+create .env.heroku
+update composer.json
+alterações no front.
+
+**Dia 7 de Dezembro**
+
+Atualização do caderno de campo.
+
 
 
 
