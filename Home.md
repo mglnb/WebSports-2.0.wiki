@@ -62,19 +62,18 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 ### Requisitos Funcionais  
 
-[RF 01] Gerenciar Cliente (Criar, editar, excluir)                                                                                 
-[RF 02] Gerenciar Funcionários (Criar, editar, excluir)    
-[RF 03] Gerenciar Quadras (Criar, editar, excluir)    
-[RF 04] Controlar Gastos   
-[RF 05] Informar disponibilidade de Quadras  
-[RF 06] Reservar Quadras  
-[RF 07] Realizar locação de Quadras                                                                           
-[RF 08] Disponibilizar Quadras                                                                                      
-[RF 09] Realizar fechamento do caixa  
-[RF 10] Gerar Relatórios de Locação    
-[RF 11] Gerar relatórios de lucratividade  
-[RF 12] Gerar relatórios de clientes cadastrados  
-[RF 13] Gerar informações de locação  
+**[RF 01] Gerenciar Cliente (Criar, editar, excluir)**                                                                                 
+**[RF 02] Gerenciar Funcionários (Criar, editar, excluir)**    
+[RF 03] Gerenciar Quadras (Criar, editar, excluir)       
+[RF 04] Informar disponibilidade de Quadras  
+**[RF 05] Reservar Quadras**  
+**[RF 06] Realizar locação de Quadras**                                                                           
+**[RF 07] Disponibilizar Quadras**                                                                                      
+[RF 08] Realizar fechamento do caixa  
+[RF 09] Gerar Relatórios de Locação    
+[RF 10] Gerar relatórios de lucratividade  
+[RF 11] Gerar relatórios de clientes cadastrados  
+[RF 12] Gerar informações de locação  
   
 ### Requisitos não Funcionais  
 
