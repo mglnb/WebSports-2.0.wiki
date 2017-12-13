@@ -97,5 +97,5 @@ A seguir serão apresentados os Requisitos Funcionais e os Requisitos Não-Funci
 
 
 ## Cronograma
-![Cronograma](https://github.com/mglnb/WebSports-2.0/blob/develop/docs/Cronograma_09_11_2017.png?raw=true)
+![Cronograma](https://raw.githubusercontent.com/mglnb/WebSports-2.0/develop/docs/Cronograma_13_12_2017.png)
 ###### Link para melhor visualização: http://goo.gl/JXungs
