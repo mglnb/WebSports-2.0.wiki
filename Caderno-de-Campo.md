@@ -411,7 +411,30 @@ Foram removido falhas dos testes.
 Alteração de métodos store que possuem relacionamentos.  
 Validação de campos de formulário.  
 Retirar validação de updates.  
-Atualizado o caderno de campo.  
+Fixs back e testes.
+Nova branch feature/pdf.
+Atualizado o caderno de campo.
+
+**Dia 13 de Dezembro**
+
+Add files via upload.
+Update UserController.php.
+Update ReservasTableSeeder.php.
+Merge de testes para feature/viewsVue.
+Merge para develop.
+Atualização de reserva controller.
+Fix store reserva.
+Alterado response para ficar mais rapido.
+Removido teste.
+Fix testes.
+Fix response.
+Fix update.
+Fix relatorio.
+Pagaento padrão.
+Alterado seed.
+Atualização do caderno de campo.
+
+  
 
 
 
