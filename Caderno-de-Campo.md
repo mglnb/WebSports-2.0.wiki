@@ -360,6 +360,59 @@ alterações no front.
 **Dia 7 de Dezembro**
 
 Atualização do caderno de campo.  
+Update composer.json
+Composer lock.
+Alterado cliente factory.
+Fix factories.
+Pluck to array.
+Modified procfile.
+Removido front.
+Procfiile.
+
+**Dia 8 de Dezembro**
+
+Update Readme.md.
+
+**Dia 10 de Dezembro**
+
+Criado testes de rotas.
+Alterado factory.
+Update ReservasTableSeeder.php
+
+**Dia 11 de Dezembro**
+
+Merge da branch de testes para develop.
+Adicionado novos testes.
+Alteração nos relacionamentos e relatorios.
+Crud para usuário do sistema finalizado.
+Merge issue #44.
+Barra de edição.
+Merge branch feature/backEnd para develop.
+Fix relatorio.
+Update ReservasTableSeeder.php
+Adição de logica nos métodos show das controllers.
+
+**Dia 12 de Dezembro**
+
+Update api.php
+Relatorio testes.
+Merge develop para feature/backend.
+Alinhamento.
+Feito testes de reservas.
+Feito testes de reservas atualizados.
+Feito teste de endereços e alterado o nome da classe para teste de rotas.
+Feito teste de pagamento.
+Feito teste de quadra.
+Removido fronte.
+Procfile.
+Relatorio teste.
+Update Readme.md
+Foram removido falhas dos testes.
+Alteração de métodos store que possuem relacionamentos.
+Validação de campos de formulário.
+Retirar validação de updates.
+Atualizado o caderno de campo.
+
 
 
 
